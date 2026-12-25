@@ -45,9 +45,6 @@ uuid.workspace = true
 space-station = "0.1.1"
 rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
 
-[dev-dependencies]
-tokio.workspace = true
-uuid.workspace = true
 
 [lints]
 workspace = true
